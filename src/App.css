@@ -1,0 +1,75 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+}
+
+.section-loader {
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.loader-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.loader-dots span {
+  width: 10px;
+  height: 10px;
+  background: var(--accent-color);
+  border-radius: 50%;
+  animation: dot-pulse 1.5s infinite ease-in-out;
+}
+
+.loader-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loader-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes dot-pulse {
+
+  0%,
+  100% {
+    transform: scale(0.8);
+    opacity: 0.4;
+  }
+
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+/* Background Gradients */
+.bg-glow {
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: -1;
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+.top-right {
+  top: -200px;
+  right: -200px;
+  background: radial-gradient(circle, var(--accent-color) 0%, transparent 70%);
+}
+
+.bottom-left {
+  bottom: -200px;
+  left: -200px;
+  background: radial-gradient(circle, #a855f7 0%, transparent 70%);
+}
